@@ -13,11 +13,11 @@
 # BizSpring商城、跨境電商，專註精品獨立站
 # 體驗地址
 
-| 系統 | APP下載 | H5 URL | PC URL|
-|--|--|--|--|
-| 商城 | https://cross-border.bizspring.cn/shop.apk | https://cross-border.bizspring.cn/shop/# | https://cross-border.bizspring.cn/pc/# |
-| 商家 | https://cross-border.bizspring.cn/merchant.apk | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
-| 管理 |  |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
+| 系統  | H5 URL | PC URL|
+|--|--|--|
+| 商城  | https://cross-border.bizspring.cn | https://cross-border.bizspring.cn |
+| 商家  | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
+| 管理  |  https://cross-border.bizspring.cn/manager/ |https://cross-border.bizspring.cn/manager/ |
 
 ### 官網地址
 [https://www.bizspring.cn](https://docs.bizspring.cn)
@@ -105,15 +105,15 @@ App、Android App等），實現跨平臺應用的快速建設和落地。
 
 **全場景客戶平臺**<br />BizSpring客戶平臺，讓消費者可以在任何地方、任何時間進行購物。客戶端設計簡潔，使用方便。消費者可以直接在移動設備上瀏覽和購買商品，也可以享受個性化的推薦和服務，查看商品詳情，比較不同商家的價格和質量，下訂單並支付。客戶端平臺也提供消費者與商家的溝通渠道，消費者可以提出問題或反饋，商家可以提供解答和服務。
 # 系統預覽
-![跨境電商預覽.jpg](https://upload-images.jianshu.io/upload_images/28926578-c92f4a5fac5a8e26.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![images.jpg](/images.jpg)
 
 # 體驗地址
 
-| 系統 | APP下載 | H5 URL | PC URL|
-|--|--|--|--|
-| 商城 | https://cross-border.bizspring.cn/shop.apk | https://cross-border.bizspring.cn/shop/# | https://cross-border.bizspring.cn/pc/# |
-| 商家 | https://cross-border.bizspring.cn/merchant.apk | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
-| 管理 |  |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
+| 系統  | H5 URL | PC URL|
+|--|--|--|
+| 商城  | https://cross-border.bizspring.cn | https://cross-border.bizspring.cn |
+| 商家  | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
+| 管理  |  https://cross-border.bizspring.cn/manager/ |https://cross-border.bizspring.cn/manager/ |
 
 # 實施
 ### 安裝前準備
