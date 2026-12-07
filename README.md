@@ -137,7 +137,7 @@ App、Android App等），实现跨平台应用的快速建设和落地。
 
 **全场景客户平台**<br />BizSpring客户平台，让消费者可以在任何地方、任何时间进行购物。客户端设计简洁，使用方便。消费者可以直接在移动设备上浏览和购买商品，也可以享受个性化的推荐和服务，查看商品详情，比较不同商家的价格和质量，下订单并支付。客户端平台也提供消费者与商家的沟通渠道，消费者可以提出问题或反馈，商家可以提供解答和服务。
 # 系统预览
-![跨境电商预览.jpg](https://upload-images.jianshu.io/upload_images/28926578-c92f4a5fac5a8e26.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![跨境电商预览.jpg](/images.jpg)
 
 # 体验地址
 
