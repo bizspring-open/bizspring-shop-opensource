@@ -23,12 +23,11 @@
 # 체험 주소
 
 
-
- | 시스템 | 앱 다운로드 | H5 URL | PC URL|
-|--|--|--|--|
-| 쇼핑몰 | https://cross-border.bizspring.cn/shop.apk | https://cross-border.bizspring.cn/shop/# | https://cross-border.bizspring.cn/pc/# |
-| 판매자 | https://cross-border.bizspring.cn/merchant.apk | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
-| 관리 |  |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
+ | 시스템 | H5 URL | PC URL |
+|--|--|--|
+| 쇼핑몰  | https://cross-border.bizspring.cn | https://cross-border.bizspring.cn |
+| 판매자  | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
+| 관리 |  https://cross-border.bizspring.cn/manager/ |https://cross-border.bizspring.cn/manager/ |
 
 
  ### 공식 웹사이트 주소
@@ -156,7 +155,7 @@ BizSpring 전자상거래 플랫폼은 모바일 터치스크린 쇼핑몰, 태�
 
  **전 장면 고객 플랫폼**<br />BizSpring 고객 플랫폼은 소비자가 언제 어디서나 쇼핑할 수 있도록 합니다. 클라이언트 디자인은 간결하고 사용이 편리합니다. 소비자는 모바일 기기에서 직접 상품을 검색하고 구매할 수 있으며, 개인화된 추천과 서비스를 누리고, 상품 상세 정보를 확인하며, 다양한 판매자의 가격과 품질을 비교하고, 주문 및 결제를 진행할 수 있습니다. 클라이언트 플랫폼은 또한 소비자와 판매자 간의 소통 채널을 제공하여 소비자가 질문이나 피드백을 제기하고, 판매자가 답변과 서비스를 제공할 수 있도록 합니다.
 # 시스템 미리보기
-![跨境电商预览.jpg](https://upload-images.jianshu.io/upload_images/28926578-c92f4a5fac5a8e26.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![images.jpg](/images.jpg)
 
 
 
@@ -164,11 +163,11 @@ BizSpring 전자상거래 플랫폼은 모바일 터치스크린 쇼핑몰, 태�
 
 
 
- | 시스템 | 앱 다운로드 | H5 URL | PC URL |
-|--|--|--|--|
-| 쇼핑몰 | https://cross-border.bizspring.cn/shop.apk | https://cross-border.bizspring.cn/shop/# | https://cross-border.bizspring.cn/pc/# |
-| 판매자 | https://cross-border.bizspring.cn/merchant.apk | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
-| 관리 |  |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
+ | 시스템 | H5 URL | PC URL |
+|--|--|--|
+| 쇼핑몰  | https://cross-border.bizspring.cn | https://cross-border.bizspring.cn |
+| 판매자  | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
+| 관리 |  https://cross-border.bizspring.cn/manager/ |https://cross-border.bizspring.cn/manager/ |
 
 
 
