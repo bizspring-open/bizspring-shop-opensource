@@ -26,7 +26,7 @@
 
  | النظام | عنوان URL H5 | عنوان URL للكمبيوتر الشخصي |
 |--|--|--|
-| المركز التجاري  | https://cross-border.bizspring.cn/shop/# | https://cross-border.bizspring.cn/pc/# |
+| المركز التجاري  | https://cross-border.bizspring.cn | https://cross-border.bizspring.cn |
 | بوابة التاجر  | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
 | بوابة الإدارة |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
 
