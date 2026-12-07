@@ -24,11 +24,11 @@
 
 
 
- | Système | Téléchargement de l'application | URL H5 | URL PC |
-|--|--|--|--|
-| Centre commercial | https://cross-border.bizspring.cn/shop.apk | https://cross-border.bizspring.cn/shop/# | https://cross-border.bizspring.cn/pc/# |
-| Portail marchand | https://cross-border.bizspring.cn/merchant.apk | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
-| Portail administrateur |  |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
+ | Système  | URL H5 | URL PC |
+|--|--|--|
+| Mall  | https://cross-border.bizspring.cn | https://cross-border.bizspring.cn |
+| Portail marchand  | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
+| Portail de gestion |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
 
 
  ### Adresse du site officiel
@@ -157,7 +157,7 @@ L'architecture multiservices améliore la résilience globale de la plateforme, 
 
  **Plateforme client omnicanale**<br />La plateforme client de BizSpring permet aux consommateurs de faire leurs achats à tout moment et en tout lieu. Conçue pour être simple et facile à utiliser, elle permet aux consommateurs de parcourir et d'acheter des produits directement sur leurs appareils mobiles. Ils peuvent bénéficier de recommandations et de services personnalisés, consulter les détails des produits, comparer les prix et la qualité entre les différents commerçants, passer des commandes et effectuer des paiements. La plateforme client facilite également les canaux de communication entre les consommateurs et les commerçants, permettant aux consommateurs de poser des questions ou de donner leur avis, tandis que les commerçants proposent des solutions et des services.
 # Aperçu du système
-![Cross-Border E-commerce Preview.jpg](https://upload-images.jianshu.io/upload_images/28926578-c92f4a5fac5a8e26.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![images.jpg](/images.jpg)
 
 
 
@@ -165,11 +165,11 @@ L'architecture multiservices améliore la résilience globale de la plateforme, 
 
 
 
- | Système | Téléchargement de l'application | URL H5 | URL PC |
-|--|--|--|--|
-| Mall | https://cross-border.bizspring.cn/shop.apk | https://cross-border.bizspring.cn/shop/# | https://cross-border.bizspring.cn/pc/# |
-| Portail marchand | https://cross-border.bizspring.cn/merchant.apk | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
-| Portail de gestion |  |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
+ | Système  | URL H5 | URL PC |
+|--|--|--|
+| Mall  | https://cross-border.bizspring.cn | https://cross-border.bizspring.cn |
+| Portail marchand  | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
+| Portail de gestion |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
 
 
 
