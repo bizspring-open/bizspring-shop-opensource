@@ -24,11 +24,43 @@
 
 
 
- | System | App Download | H5 URL | PC URL |
-|--|--|--|--|
-| Mall | https://cross-border.bizspring.cn/shop.apk | https://cross-border.bizspring.cn/shop/# | https://cross-border.bizspring.cn/pc/# |
-| Merchant | https://cross-border.bizspring.cn/merchant.apk | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
-| Admin |  |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
+| System | H5 URL | PC URL |
+|--|--|--|
+|--|Default Tenant of the Platform (sb2b2c Supply Chain Mall)|--|
+| Mall | https://default.saas.bizspring.cn | https://default.saas.bizspring.cn |
+| Distributors/Wholesalers | https://default-dealer.saas.bizspring.cn | https://default-dealer.saas.bizspring.cn |
+| Merchants | https://default.saas.bizspring.cn/merchant/# | https://default.saas.bizspring.cn/biz/#|
+| Suppliers | https://default.saas.bizspring.cn/supplier/# | https://default.saas.bizspring.cn/supplier-pc/#|
+| Tenant Management | https://default.saas.bizspring.cn/tenant/# | https://default.saas.bizspring.cn/tenant/#|
+|--|--|--|
+|--|Tenant: Hong Kong Dragon (B2B 1688 model)|--||
+| Distributors/Wholesalers | https://julong-dealer.saas.bizspring.cn | https://julong-dealer.saas.bizspring.cn ||
+| Suppliers | https://julong.saas.bizspring.cn/supplier/# | https://julong.saas.bizspring.cn/supplier-pc/#|
+| Tenant Management | https://julong.saas.bizspring.cn/tenant/# | https://julong.saas.bizspring.cn/tenant/#|
+|--|--|--|
+|--|Tenant - Beijing Dayu (B2B2C multi-store mall)|--|
+| Mall | https://dayu.saas.bizspring.cn | https://dayu.saas.bizspring.cn |
+| Merchant | https://dayu.saas.bizspring.cn/merchant/# | https://dayu.saas.bizspring.cn/biz/#|
+| Tenant Management | https://dayu.saas.bizspring.cn/tenant/# | https://dayu.saas.bizspring.cn/tenant/#|
+|--|--|--|
+|--|Tenant: Shanghai Huasheng (B2C Self-Service Mall)|--|
+| Mall | https://huasheng.saas.bizspring.cn | https://huasheng.saas.bizspring.cn |
+| Merchant | https://huasheng.saas.bizspring.cn/merchant/# | https://huasheng.saas.bizspring.cn/biz/#|
+| Tenant Management | https://huasheng.saas.bizspring.cn/tenant/# | https://huasheng.saas.bizspring.cn/tenant/#|
+|--|--|--|
+|--|Tenant: Hangzhou Sanmu (S2B Self-operated Wholesale Mall)|--|
+| Distributor/Wholesale | https://sanmu-dealer.saas.bizspring.cn | https://sanmu-dealer.saas.bizspring.cn |
+| Supplier | https://sanmu.saas.bizspring.cn/supplier/# | https://sanmu.saas.bizspring.cn/supplier-pc/#|
+| Tenant Management | https://sanmu.saas.bizspring.cn/tenant/# | https://sanmu.saas.bizspring.cn/tenant/#|
+|--|--|--|
+|--|Tenant: Jin Cheng (sb2b2c Supply Chain Mall)|--|
+| Mall | https://jincheng.saas.bizspring.cn | https://jincheng.saas.bizspring.cn |
+| Distributors/Wholesalers | https://jincheng-dealer.saas.bizspring.cn | https://jincheng-dealer.saas.bizspring.cn |
+| Merchants | https://jincheng.saas.bizspring.cn/merchant/# | https://jincheng.saas.bizspring.cn/biz/# |
+| Suppliers | https://jincheng.saas.bizspring.cn/supplier/# | https://jincheng.saas.bizspring.cn/supplier-pc/# |
+| Tenant Management | https://jincheng.saas.bizspring.cn/tenant/# | https://jincheng.saas.bizspring.cn/tenant/#|
+|--|Platform Management|--|
+| Mall | https://saas.bizspring.cn/manager/ | https://saas.bizspring.cn/manager/ |
 
 
  ### Official Website Address
@@ -164,11 +196,43 @@ The multi-service architecture enhances the platform's overall resilience. Its f
 
 
 
- | System | APP Download | H5 URL | PC URL |
-|--|--|--|--|
-| Mall | https://cross-border.bizspring.cn/shop.apk | https://cross-border.bizspring.cn/shop/# | https://cross-border.bizspring.cn/pc/# |
-| Merchant | https://cross-border.bizspring.cn/merchant.apk | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
-| Management |  |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
+| System | H5 URL | PC URL |
+|--|--|--|
+|--|Default Tenant of the Platform (sb2b2c Supply Chain Mall)|--|
+| Mall | https://default.saas.bizspring.cn | https://default.saas.bizspring.cn |
+| Distributors/Wholesalers | https://default-dealer.saas.bizspring.cn | https://default-dealer.saas.bizspring.cn |
+| Merchants | https://default.saas.bizspring.cn/merchant/# | https://default.saas.bizspring.cn/biz/#|
+| Suppliers | https://default.saas.bizspring.cn/supplier/# | https://default.saas.bizspring.cn/supplier-pc/#|
+| Tenant Management | https://default.saas.bizspring.cn/tenant/# | https://default.saas.bizspring.cn/tenant/#|
+|--|--|--|
+|--|Tenant: Hong Kong Dragon (B2B 1688 model)|--||
+| Distributors/Wholesalers | https://julong-dealer.saas.bizspring.cn | https://julong-dealer.saas.bizspring.cn ||
+| Suppliers | https://julong.saas.bizspring.cn/supplier/# | https://julong.saas.bizspring.cn/supplier-pc/#|
+| Tenant Management | https://julong.saas.bizspring.cn/tenant/# | https://julong.saas.bizspring.cn/tenant/#|
+|--|--|--|
+|--|Tenant - Beijing Dayu (B2B2C multi-store mall)|--|
+| Mall | https://dayu.saas.bizspring.cn | https://dayu.saas.bizspring.cn |
+| Merchant | https://dayu.saas.bizspring.cn/merchant/# | https://dayu.saas.bizspring.cn/biz/#|
+| Tenant Management | https://dayu.saas.bizspring.cn/tenant/# | https://dayu.saas.bizspring.cn/tenant/#|
+|--|--|--|
+|--|Tenant: Shanghai Huasheng (B2C Self-Service Mall)|--|
+| Mall | https://huasheng.saas.bizspring.cn | https://huasheng.saas.bizspring.cn |
+| Merchant | https://huasheng.saas.bizspring.cn/merchant/# | https://huasheng.saas.bizspring.cn/biz/#|
+| Tenant Management | https://huasheng.saas.bizspring.cn/tenant/# | https://huasheng.saas.bizspring.cn/tenant/#|
+|--|--|--|
+|--|Tenant: Hangzhou Sanmu (S2B Self-operated Wholesale Mall)|--|
+| Distributor/Wholesale | https://sanmu-dealer.saas.bizspring.cn | https://sanmu-dealer.saas.bizspring.cn |
+| Supplier | https://sanmu.saas.bizspring.cn/supplier/# | https://sanmu.saas.bizspring.cn/supplier-pc/#|
+| Tenant Management | https://sanmu.saas.bizspring.cn/tenant/# | https://sanmu.saas.bizspring.cn/tenant/#|
+|--|--|--|
+|--|Tenant: Jin Cheng (sb2b2c Supply Chain Mall)|--|
+| Mall | https://jincheng.saas.bizspring.cn | https://jincheng.saas.bizspring.cn |
+| Distributors/Wholesalers | https://jincheng-dealer.saas.bizspring.cn | https://jincheng-dealer.saas.bizspring.cn |
+| Merchants | https://jincheng.saas.bizspring.cn/merchant/# | https://jincheng.saas.bizspring.cn/biz/# |
+| Suppliers | https://jincheng.saas.bizspring.cn/supplier/# | https://jincheng.saas.bizspring.cn/supplier-pc/# |
+| Tenant Management | https://jincheng.saas.bizspring.cn/tenant/# | https://jincheng.saas.bizspring.cn/tenant/#|
+|--|Platform Management|--|
+| Mall | https://saas.bizspring.cn/manager/ | https://saas.bizspring.cn/manager/ |
 
 
 
