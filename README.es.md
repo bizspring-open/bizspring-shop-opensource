@@ -28,7 +28,7 @@
 |--|--|--|
 | Centro comercial  | https://cross-border.bizspring.cn | https://cross-border.bizspring.cn |
 | Portal para comerciantes  | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
-| Portal de administración |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
+| Portal de administración |  https://cross-border.bizspring.cn/manager/ |https://cross-border.bizspring.cn/manager/ |
 
 
  ### Dirección del sitio web oficial
@@ -168,7 +168,7 @@ La arquitectura multiservicio mejora la resiliencia general de la plataforma, mi
 |--|--|--|
 | Centro comercial  | https://cross-border.bizspring.cn | https://cross-border.bizspring.cn |
 | Portal del comerciante  | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
-| Portal de gestión |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
+| Portal de gestión |  https://cross-border.bizspring.cn/manager/ |https://cross-border.bizspring.cn/manager/ |
 
 
 
