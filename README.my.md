@@ -24,11 +24,11 @@
 
 
 
- | စနစ် | အက်ပ်ဒေါင်းလုဒ် | H5 URL | PC URL |
-|--|--|--|--|
-| Mall | https://cross-border.bizspring.cn/shop.apk | https://cross-border.bizspring.cn/shop/# | https://cross-border.bizspring.cn/pc/# |
-| ကုန်သည် Portal | https://cross-border.bizspring.cn/merchant.apk | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
-| အုပ်ချုပ်သူ Portal |  |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
+ | စနစ် | H5 URL | PC URL |
+|--|--|--|
+| Mall | https://cross-border.bizspring.cn | https://cross-border.bizspring.cn |
+| ကုန်သည် Portal | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
+| စီမံခန့်ခွဲမှု Portal |   https://cross-border.bizspring.cn/manager/ |https://cross-border.bizspring.cn/manager/ |
 
  ### တရားဝင် ဝက်ဘ်ဆိုဒ် လိပ်စာ
 [https://www.bizspring.cn](https://docs.bizspring.cn)
@@ -154,7 +154,7 @@ BizSpring အီလက်ထရွန်နစ် ကုန်သွယ်ရေ
 
  **အွန်လိုင်းစျေးဝယ်ဖောက်သည်ပလက်ဖောင်း**<br />BizSpring ၏ ဖောက်သည်ပလက်ဖောင်းသည် စျေးဝယ်သူများအား မည်သည့်အချိန်၊ မည်သည့်နေရာတွင်မဆို စျေးဝယ်နိုင်စေသည်။ ရိုးရှင်းလွယ်ကူစွာ အသုံးပြုနိုင်ရန် ဒီဇိုင်းထုတ်ထားပြီး မိုဘိုင်းကိရိယာများမှတဆင့် ထုတ်ကုန်များကို တိုက်ရိုက် ကြည့်ရှု၍ ဝယ်ယူနိုင်သည်။ စျေးဝယ်သူများသည် ကိုယ်ပိုင်စိတ်ကြိုက် အကြံပြုချက်များနှင့် ဝန်ဆောင်မှုများကို ခံစားနိုင်ပြီး ထုတ်ကုန်အသေးစိတ်ကို ကြည့်ရှု၊ ကုန်သည်အလိုက် စျေးနှုန်းနှင့် အရည်အသွေးကို နှိုင်းယှဉ်၊ အော်ဒါတင်၊ ငွေပေးချေခြင်းများ ပြုလုပ်နိုင်သည်။ ထို့အပြင် ဖောက်သည်ပလက်ဖောင်းသည် စျေးဝယ်သူများနှင့် ကုန်သည်များအကြား ဆက်သွယ်ရေးလမ်းကြောင်းများကိုလည်း ပံ့ပိုးပေးကာ စျေးဝယ်သူများမှ မေးခွန်းမေးခြင်း သို့မဟုတ် တုံ့ပြန်ချက်ပေးခြင်းများ ပြုလုပ်နိုင်ပြီး ကုန်သည်များမှ ဖြေရှင်းချက်များနှင့် ဝန်ဆောင်မှုများ ပေးဆောင်နိုင်သည်။
 # စနစ်ကြိုကြည့်ခြင်း
-![Cross-Border E-commerce Preview.jpg](https://upload-images.jianshu.io/upload_images/28926578-c92f4a5fac5a8e26.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![images.jpg](/images.jpg)
 
 
 
@@ -162,11 +162,11 @@ BizSpring အီလက်ထရွန်နစ် ကုန်သွယ်ရေ
 
 
 
- | စနစ် | အက်ပ်ဒေါင်းလုဒ် | H5 URL | PC URL |
-|--|--|--|--|
-| Mall | https://cross-border.bizspring.cn/shop.apk | https://cross-border.bizspring.cn/shop/# | https://cross-border.bizspring.cn/pc/# |
-| ကုန်သည် Portal | https://cross-border.bizspring.cn/merchant.apk | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
-| စီမံခန့်ခွဲမှု Portal |  |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
+ | စနစ် | H5 URL | PC URL |
+|--|--|--|
+| Mall | https://cross-border.bizspring.cn | https://cross-border.bizspring.cn |
+| ကုန်သည် Portal | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
+| စီမံခန့်ခွဲမှု Portal |   https://cross-border.bizspring.cn/manager/ |https://cross-border.bizspring.cn/manager/ |
 
 
 
