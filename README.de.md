@@ -156,7 +156,7 @@ Die Multi-Service-Architektur verbessert die allgemeine Ausfallsicherheit der Pl
 
  **Omni-Channel-Kundenplattform**<br />Die Kundenplattform von BizSpring ermöglicht es Verbrauchern, jederzeit und überall einzukaufen. Der Client ist auf Einfachheit und Benutzerfreundlichkeit ausgelegt und ermöglicht es Verbrauchern, Produkte direkt auf mobilen Geräten zu suchen und zu kaufen. Sie können personalisierte Empfehlungen und Dienstleistungen in Anspruch nehmen, Produktdetails anzeigen, Preise und Qualität verschiedener Händler vergleichen, Bestellungen aufgeben und Zahlungen vornehmen. Die Client-Plattform erleichtert auch die Kommunikation zwischen Verbrauchern und Händlern, sodass Verbraucher Fragen stellen oder Feedback geben können, während Händler Lösungen und Dienstleistungen anbieten.
 # Systemvorschau
-![Cross-Border E-Commerce Preview.jpg](https://upload-images.jianshu.io/upload_images/28926578-c92f4a5fac5a8e26.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![images.jpg](/images.jpg)
 
 
 
