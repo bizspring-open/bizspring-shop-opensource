@@ -24,11 +24,11 @@
 
 
 
- | Sistema | Descarga de la aplicación | URL H5 | URL para PC |
-|--|--|--|--|
-| Centro comercial | https://cross-border.bizspring.cn/shop.apk | https://cross-border.bizspring.cn/shop/# | https://cross-border.bizspring.cn/pc/# |
-| Portal para comerciantes | https://cross-border.bizspring.cn/merchant.apk | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
-| Portal de administración |  |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
+ | Sistema  | URL H5 | URL para PC |
+|--|--|--|
+| Centro comercial  | https://cross-border.bizspring.cn | https://cross-border.bizspring.cn |
+| Portal para comerciantes  | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
+| Portal de administración |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
 
 
  ### Dirección del sitio web oficial
@@ -164,11 +164,11 @@ La arquitectura multiservicio mejora la resiliencia general de la plataforma, mi
 
 
 
- | Sistema | Descarga de la aplicación | URL H5 | URL para PC |
-|--|--|--|--|
-| Centro comercial | https://cross-border.bizspring.cn/shop.apk | https://cross-border.bizspring.cn/shop/# | https://cross-border.bizspring.cn/pc/# |
-| Portal del comerciante | https://cross-border.bizspring.cn/merchant.apk | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
-| Portal de gestión |  |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
+ | Sistema  | URL H5 | URL para PC |
+|--|--|--|
+| Centro comercial  | https://cross-border.bizspring.cn | https://cross-border.bizspring.cn |
+| Portal del comerciante  | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
+| Portal de gestión |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
 
 
 
