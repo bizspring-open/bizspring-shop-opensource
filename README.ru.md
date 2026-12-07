@@ -22,13 +22,11 @@
  # BizSpring Mall, трансграничная электронная коммерция, посвященная премиальным независимым сайтам
 # Адрес для посещения
 
-
-
- | Система | Скачать приложение | URL H5 | URL для ПК |
-|--|--|--|--|
-| Торговый центр | https://cross-border.bizspring.cn/shop.apk | https://cross-border.bizspring.cn/shop/# | https://cross-border.bizspring.cn/pc/# |
-| Портал продавца | https://cross-border.bizspring.cn/merchant.apk | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
-| Портал администратора |  |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
+ | Система |  URL H5 | URL для ПК |
+|--|--|--|
+| Торговый центр  | https://cross-border.bizspring.cn | https://cross-border.bizspring.cn |
+| Портал продавца  | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/# |
+| Портал управления  |  https://cross-border.bizspring.cn/manager/ |https://cross-border.bizspring.cn/manager/ |
 
  ### Адрес официального веб-сайта
 [https://www.bizspring.cn](https://docs.bizspring.cn)
@@ -155,7 +153,7 @@
 
  **Омниканальная платформа для клиентов**<br />Платформа BizSpring для клиентов позволяет потребителям делать покупки в любое время и в любом месте. Разработанный с учетом простоты и удобства использования, клиент позволяет потребителям просматривать и покупать продукты прямо на мобильных устройствах. Они могут пользоваться персонализированными рекомендациями и услугами, просматривать информацию о продуктах, сравнивать цены и качество у разных продавцов, размещать заказы и производить оплату. Клиентская платформа также облегчает коммуникацию между потребителями и продавцами, позволяя потребителям задавать вопросы или оставлять отзывы, а продавцам — предлагать решения и услуги.
 # Предварительный просмотр системы
-![Предварительный просмотр трансграничной электронной коммерции.jpg](https://upload-images.jianshu.io/upload_images/28926578-c92f4a5fac5a8e26.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![images.jpg](/images.jpg)
 
 
 
@@ -163,11 +161,11 @@
 
 
 
- | Система | Скачать приложение | URL H5 | URL для ПК |
-|--|--|--|--|
-| Торговый центр | https://cross-border.bizspring.cn/shop.apk | https://cross-border.bizspring.cn/shop/# | https://cross-border.bizspring.cn/pc/# |
-| Портал продавца | https://cross-border.bizspring.cn/merchant.apk | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
-| Портал управления |  |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
+ | Система |  URL H5 | URL для ПК |
+|--|--|--|
+| Торговый центр  | https://cross-border.bizspring.cn | https://cross-border.bizspring.cn |
+| Портал продавца  | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
+| Портал управления  |  https://cross-border.bizspring.cn/manager/ |https://cross-border.bizspring.cn/manager/ |
 
 
 
