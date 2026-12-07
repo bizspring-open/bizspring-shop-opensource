@@ -23,12 +23,11 @@
 # Endereço da Experiência
 
 
-
- | Sistema | Download da aplicação | URL H5 | URL do PC |
-|--|--|--|--|
-| Mall | https://cross-border.bizspring.cn/shop.apk | https://cross-border.bizspring.cn/shop/# | https://cross-border.bizspring.cn/pc/# |
-| Portal do comerciante | https://cross-border.bizspring.cn/merchant.apk | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
-| Portal do administrador |  |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
+ | Sistema  | URL H5 | URL para PC |
+|--|--|--|
+| Mall  | https://cross-border.bizspring.cn | https://cross-border.bizspring.cn |
+| Portal do comerciante  | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
+| Portal de gestão   |  https://cross-border.bizspring.cn/manager/ |https://cross-border.bizspring.cn/manager/ |
 
  ### Endereço do site oficial
 [https://www.bizspring.cn](https://docs.bizspring.cn)
@@ -155,7 +154,7 @@ A arquitetura multisserviço melhora a resiliência geral da plataforma, enquant
 
  **Plataforma Omni-Channel para Clientes**<br />A plataforma para clientes da BizSpring permite que os consumidores façam compras a qualquer hora e em qualquer lugar. Projetada para ser simples e fácil de usar, a plataforma permite que os consumidores naveguem e comprem produtos diretamente em dispositivos móveis. Eles podem desfrutar de recomendações e serviços personalizados, visualizar detalhes dos produtos, comparar preços e qualidade entre comerciantes, fazer pedidos e efetuar pagamentos. A plataforma também facilita os canais de comunicação entre consumidores e comerciantes, permitindo que os consumidores façam perguntas ou forneçam feedback, enquanto os comerciantes oferecem soluções e serviços.
 # Pré-visualização do sistema
-![Pré-visualização do comércio eletrónico transfronteiriço.jpg](https://upload-images.jianshu.io/upload_images/28926578-c92f4a5fac5a8e26.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![images.jpg](/images.jpg)
 
 
 
@@ -163,11 +162,11 @@ A arquitetura multisserviço melhora a resiliência geral da plataforma, enquant
 
 
 
- | Sistema | Download da aplicação | URL H5 | URL para PC |
-|--|--|--|--|
-| Mall | https://cross-border.bizspring.cn/shop.apk | https://cross-border.bizspring.cn/shop/# | https://cross-border.bizspring.cn/pc/# |
-| Portal do comerciante | https://cross-border.bizspring.cn/merchant.apk | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
-| Portal de gestão |  |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
+ | Sistema  | URL H5 | URL para PC |
+|--|--|--|
+| Mall  | https://cross-border.bizspring.cn | https://cross-border.bizspring.cn |
+| Portal do comerciante  | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
+| Portal de gestão   |  https://cross-border.bizspring.cn/manager/ |https://cross-border.bizspring.cn/manager/ |
 
 
 
