@@ -23,12 +23,11 @@
 # Địa chỉ trải nghiệm
 
 
-
- | Hệ thống | Tải xuống ứng dụng | URL H5 | URL PC|
-|--|--|--|--|
-| Trung tâm thương mại | https://cross-border.bizspring.cn/shop.apk | https://cross-border.bizspring.cn/shop/# | https://cross-border.bizspring.cn/pc/# |
-| Nhà bán lẻ | https://cross-border.bizspring.cn/merchant.apk | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
-| Quản lý |  |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
+ | Hệ thống  | URL H5 | URL PC|
+|--|--|--|
+| Trung tâm thương mại  | https://cross-border.bizspring.cn | https://cross-border.bizspring.cn |
+| Nhà cung cấp  | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
+| Quản lý |  https://cross-border.bizspring.cn/manager/ |https://cross-border.bizspring.cn/manager/ |
 
  ### Địa chỉ trang web chính thức
 [https://www.bizspring.cn](https://docs.bizspring.cn)
@@ -155,7 +154,7 @@ Kiến trúc đa dịch vụ nâng cao khả năng chịu áp lực tổng hợp
 
  **Nền tảng khách hàng toàn cảnh**<br />Nền tảng khách hàng BizSpring cho phép người tiêu dùng mua sắm ở bất kỳ đâu, bất kỳ lúc nào. Nền tảng khách hàng được thiết kế đơn giản, dễ sử dụng. Người tiêu dùng có thể trực tiếp duyệt và mua hàng trên thiết bị di động, đồng thời tận hưởng các đề xuất và dịch vụ cá nhân hóa, xem chi tiết sản phẩm, so sánh giá cả và chất lượng của các thương nhân khác nhau, đặt hàng và thanh toán. Nền tảng khách hàng cũng cung cấp kênh liên lạc giữa người tiêu dùng và thương nhân, người tiêu dùng có thể đặt câu hỏi hoặc phản hồi, thương nhân có thể cung cấp câu trả lời và dịch vụ.
 # Xem trước hệ thống
-![Xem trước thương mại điện tử xuyên biên giới.jpg](https://upload-images.jianshu.io/upload_images/28926578-c92f4a5fac5a8e26.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![images.jpg](/images.jpg)
 
 
 
@@ -163,11 +162,11 @@ Kiến trúc đa dịch vụ nâng cao khả năng chịu áp lực tổng hợp
 
 
 
- | Hệ thống | Tải xuống ứng dụng | URL H5 | URL PC|
-|--|--|--|--|
-| Trung tâm thương mại | https://cross-border.bizspring.cn/shop.apk | https://cross-border.bizspring.cn/shop/# | https://cross-border.bizspring.cn/pc/# |
-| Nhà cung cấp | https://cross-border.bizspring.cn/merchant.apk | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
-| Quản lý |  |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
+ | Hệ thống  | URL H5 | URL PC|
+|--|--|--|
+| Trung tâm thương mại  | https://cross-border.bizspring.cn | https://cross-border.bizspring.cn |
+| Nhà cung cấp  | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
+| Quản lý |  https://cross-border.bizspring.cn/manager/ |https://cross-border.bizspring.cn/manager/ |
 
 
 
