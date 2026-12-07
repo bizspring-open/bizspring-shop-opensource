@@ -23,12 +23,11 @@
 # Alamat Pengalaman
 
 
-
- | Sistem | Muat Turun Aplikasi | URL H5 | URL PC |
-|--|--|--|--|
-| Mall | https://cross-border.bizspring.cn/shop.apk | https://cross-border.bizspring.cn/shop/# | https://cross-border.bizspring.cn/pc/# |
-| Portal Penjual | https://cross-border.bizspring.cn/merchant.apk | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
-| Portal Pentadbir |  |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
+| Sistem | URL H5 | URL PC |
+|--|--|--|
+| Mall  | https://cross-border.bizspring.cn | https://cross-border.bizspring.cn |
+| Portal Penjual  | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
+| Portal Pengurusan |  https://cross-border.bizspring.cn/manager/ |https://cross-border.bizspring.cn/manager/ |
 
 
  ### Alamat Rasmi Laman Web
@@ -156,7 +155,7 @@ Seni bina pelbagai perkhidmatan meningkatkan ketahanan keseluruhan platform, man
 
  **Platform Pelanggan Omni-Saluran**<br />Platform pelanggan BizSpring membolehkan pengguna membeli-belah pada bila-bila masa, di mana-mana sahaja. Direka untuk kesederhanaan dan kemudahan penggunaan, klien ini membolehkan pengguna menelusuri dan membeli produk terus pada peranti mudah alih. Mereka boleh menikmati cadangan dan perkhidmatan peribadi, melihat butiran produk, membandingkan harga dan kualiti merentas peniaga, membuat pesanan, dan membuat pembayaran. Platform klien ini juga memudahkan saluran komunikasi antara pengguna dan peniaga, membolehkan pengguna mengemukakan soalan atau memberikan maklum balas manakala peniaga menawarkan penyelesaian dan perkhidmatan.
 # Pratonton Sistem
-![Pratonton E-dagang Lintas Batas.jpg](https://upload-images.jianshu.io/upload_images/28926578-c92f4a5fac5a8e26.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![images.jpg](/images.jpg)
 
 
 
@@ -164,11 +163,11 @@ Seni bina pelbagai perkhidmatan meningkatkan ketahanan keseluruhan platform, man
 
 
 
- | Sistem | Muat Turun Aplikasi | URL H5 | URL PC |
-|--|--|--|--|
-| Mall | https://cross-border.bizspring.cn/shop.apk | https://cross-border.bizspring.cn/shop/# | https://cross-border.bizspring.cn/pc/# |
-| Portal Penjual | https://cross-border.bizspring.cn/merchant.apk | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
-| Portal Pengurusan |  |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
+| Sistem | URL H5 | URL PC |
+|--|--|--|
+| Mall  | https://cross-border.bizspring.cn | https://cross-border.bizspring.cn |
+| Portal Penjual  | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
+| Portal Pengurusan |  https://cross-border.bizspring.cn/manager/ |https://cross-border.bizspring.cn/manager/ |
 
 
 
