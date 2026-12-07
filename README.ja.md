@@ -24,11 +24,11 @@
 
 
 
-| システム | アプリダウンロード | H5 URL | PC URL|
-|--|--|--|--|
-| モール | https://cross-border.bizspring.cn/shop.apk | https://cross-border.bizspring.cn/shop/# | https://cross-border.bizspring.cn/pc/# |
-| 販売者 | https://cross-border.bizspring.cn/merchant.apk | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
-| 管理 |  |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
+| システム  | H5 URL | PC URL |
+|--|--|--|
+| モール  | https://cross-border.bizspring.cn | https://cross-border.bizspring.cn |
+| 加盟店  | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
+| 管理 |   https://cross-border.bizspring.cn/manager/ |https://cross-border.bizspring.cn/manager/ |
 
  ### 公式サイトアドレス
 [https://www.bizspring.cn](https://docs.bizspring.cn)
@@ -156,7 +156,7 @@ App、Android App等）へ展開可能。クロスプラットフォームアプ
 
 **全シーン対応顧客プラットフォーム**<br />BizSpring顧客プラットフォームは、消費者がいつでもどこでも買い物できるようにします。クライアントデザインはシンプルで使いやすく、消費者はモバイル端末で直接商品を閲覧・購入できるほか、パーソナライズされたおすすめやサービスを利用し、商品詳細を確認し、異なる店舗の価格や品質を比較し、注文・決済が可能です。クライアントプラットフォームは消費者と店舗のコミュニケーションチャネルも提供し、消費者は質問やフィードバックを提出でき、店舗は回答やサービスを提供できます。
 # システムプレビュー
-![跨境电商预览.jpg](https://upload-images.jianshu.io/upload_images/28926578-c92f4a5fac5a8e26.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![images.jpg](/images.jpg)
 
 
 
@@ -164,11 +164,11 @@ App、Android App等）へ展開可能。クロスプラットフォームアプ
 
 
 
-| システム | アプリダウンロード | H5 URL | PC URL |
-|--|--|--|--|
-| モール | https://cross-border.bizspring.cn/shop.apk | https://cross-border.bizspring.cn/shop/# | https://cross-border.bizspring.cn/pc/# |
-| 加盟店 | https://cross-border.bizspring.cn/merchant.apk | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
-| 管理 |  |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
+| システム  | H5 URL | PC URL |
+|--|--|--|
+| モール  | https://cross-border.bizspring.cn | https://cross-border.bizspring.cn |
+| 加盟店  | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
+| 管理 |   https://cross-border.bizspring.cn/manager/ |https://cross-border.bizspring.cn/manager/ |
 
 
 
