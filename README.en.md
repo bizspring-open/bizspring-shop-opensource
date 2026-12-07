@@ -188,8 +188,7 @@ The multi-service architecture enhances the platform's overall resilience. Its f
 
  **All-Scenario Customer Platform**<br />BizSpring's customer platform empowers consumers to shop anytime, anywhere. Designed with simplicity and ease of use, the client allows consumers to browse and purchase products directly on mobile devices. They can enjoy personalized recommendations and services, view product details, compare prices and quality across merchants, place orders, and make payments. The client platform also provides communication channels between consumers and merchants, enabling consumers to ask questions or provide feedback while merchants offer solutions and services.
 # System Preview
-![Cross-Border E-commerce Preview.jpg](https://upload-images.jianshu.io/upload_images/28926578-c92f4a5fac5a8e26.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
-
+![images.jpg](/images.jpg)
 
 
  # Experience Address
