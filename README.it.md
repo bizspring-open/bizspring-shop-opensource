@@ -23,12 +23,11 @@
 # Indirizzo dell'esperienza
 
 
-
- | Sistema | Download APP | URL H5 | URL PC |
-|--|--|--|--|
-| Mall | https://cross-border.bizspring.cn/shop.apk | https://cross-border.bizspring.cn/shop/# | https://cross-border.bizspring.cn/pc/# |
-| Portale commercianti | https://cross-border.bizspring.cn/merchant.apk | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
-| Portale amministratori |  |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
+ | Sistema | URL H5 | URL PC |
+|--|--|--|
+| Mall |  https://cross-border.bizspring.cn | https://cross-border.bizspring.cn |
+| Portale commercianti |  https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
+| Portale di gestione |  https://cross-border.bizspring.cn/manager/ |https://cross-border.bizspring.cn/manager/ |
 
 
  ### Indirizzo del sito web ufficiale
@@ -155,7 +154,7 @@ L'architettura multiservizio migliora la resilienza complessiva della piattaform
 
  **Piattaforma clienti omnicanale**<br />La piattaforma clienti di BizSpring consente ai consumatori di fare acquisti in qualsiasi momento e ovunque si trovino. Progettata per essere semplice e facile da usare, la piattaforma consente ai consumatori di sfogliare e acquistare prodotti direttamente sui dispositivi mobili. Possono usufruire di consigli e servizi personalizzati, visualizzare i dettagli dei prodotti, confrontare prezzi e qualità tra i diversi commercianti, effettuare ordini ed effettuare pagamenti. La piattaforma facilita anche i canali di comunicazione tra consumatori e commercianti, consentendo ai consumatori di porre domande o fornire feedback mentre i commercianti offrono soluzioni e servizi.
 # Anteprima del sistema
-![Cross-Border E-commerce Preview.jpg](https://upload-images.jianshu.io/upload_images/28926578-c92f4a5fac5a8e26.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![images.jpg](/images.jpg)
 
 
 
@@ -163,11 +162,11 @@ L'architettura multiservizio migliora la resilienza complessiva della piattaform
 
 
 
- | Sistema | Download APP | URL H5 | URL PC |
-|--|--|--|--|
-| Mall | https://cross-border.bizspring.cn/shop.apk | https://cross-border.bizspring.cn/shop/# | https://cross-border.bizspring.cn/pc/# |
-| Portale commercianti | https://cross-border.bizspring.cn/merchant.apk | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
-| Portale di gestione |  |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
+ | Sistema | URL H5 | URL PC |
+|--|--|--|
+| Mall |  https://cross-border.bizspring.cn | https://cross-border.bizspring.cn |
+| Portale commercianti |  https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
+| Portale di gestione |  https://cross-border.bizspring.cn/manager/ |https://cross-border.bizspring.cn/manager/ |
 
 
 
