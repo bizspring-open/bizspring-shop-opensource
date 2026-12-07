@@ -24,11 +24,11 @@
 
 
 
- | System | APP-Download | H5-URL | PC-URL |
-|--|--|--|--|
-| Mall | https://cross-border.bizspring.cn/shop.apk | https://cross-border.bizspring.cn/shop/# | https://cross-border.bizspring.cn/pc/# |
-| Händlerportal | https://cross-border.bizspring.cn/merchant.apk | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
-| Admin-Portal |  |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
+ | System  | H5-URL | PC-URL |
+|--|--|--|
+| Mall |  https://cross-border.bizspring.cn/shop/# | https://cross-border.bizspring.cn/pc/# |
+| Händlerportal  | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
+| Admin-Portal |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
 
 
  ### Offizielle Website-Adresse
@@ -164,11 +164,11 @@ Die Multi-Service-Architektur verbessert die allgemeine Ausfallsicherheit der Pl
 
 
 
- | System | APP-Download | H5-URL | PC-URL |
-|--|--|--|--|
-| Mall | https://cross-border.bizspring.cn/shop.apk | https://cross-border.bizspring.cn/shop/# | https://cross-border.bizspring.cn/pc/# |
-| Händlerportal | https://cross-border.bizspring.cn/merchant.apk | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
-| Verwaltungsportal |  |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
+ | System  | H5-URL | PC-URL |
+|--|--|--|
+| Mall  | https://cross-border.bizspring.cn | https://cross-border.bizspring.cn |
+| Händlerportal  | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
+| Verwaltungsportal  |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
 
 
 
