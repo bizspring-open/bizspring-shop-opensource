@@ -22,13 +22,11 @@
 # BizSpring Mall, อีคอมเมิร์ซข้ามพรมแดน, มุ่งเน้นเว็บไซต์อิสระระดับพรีเมียม
 # ประสบการณ์ที่อยู่
 
-
-
-| ระบบ | ดาวน์โหลดแอป | URL H5 | URL PC |
-|--|--|--|--|
-| ห้างสรรพสินค้า | https://cross-border.bizspring.cn/shop.apk | https://cross-border.bizspring.cn/shop/# | https://cross-border.bizspring.cn/pc/# |
-| พอร์ทัลสำหรับผู้ค้า | https://cross-border.bizspring.cn/merchant.apk | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
-| พอร์ทัลสำหรับผู้ดูแลระบบ |  |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
+| ระบบ  | URL H5 | URL PC |
+|--|--|--|
+| ห้างสรรพสินค้า  | https://cross-border.bizspring.cn | https://cross-border.bizspring.cn |
+| พอร์ทัลสำหรับผู้ค้า  | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
+| พอร์ทัลสำหรับผู้บริหาร |  https://cross-border.bizspring.cn/manager/ |https://cross-border.bizspring.cn/manager/ |
 
  ### ที่อยู่เว็บไซต์อย่างเป็นทางการ
 [https://www.bizspring.cn](https://docs.bizspring.cn)
@@ -155,7 +153,7 @@
 
 **แพลตฟอร์มลูกค้าแบบ Omni-Channel**<br />แพลตฟอร์มลูกค้าของ BizSpring ช่วยให้ผู้บริโภคสามารถช้อปปิ้งได้ทุกที่ทุกเวลา ออกแบบมาเพื่อความเรียบง่ายและใช้งานง่าย ลูกค้าสามารถเรียกดูและซื้อสินค้าได้โดยตรงผ่านอุปกรณ์มือถือ พวกเขาสามารถเพลิดเพลินกับคำแนะนำและบริการที่ปรับให้เหมาะกับบุคคล ดูรายละเอียดสินค้า เปรียบเทียบราคาและคุณภาพระหว่างร้านค้าต่างๆ สั่งซื้อ และชำระเงิน แพลตฟอร์มลูกค้ายังอำนวยความสะดวกในการสื่อสารระหว่างผู้บริโภคและร้านค้า ช่วยให้ผู้บริโภคสามารถถามคำถามหรือให้ข้อเสนอแนะ ในขณะที่ร้านค้าสามารถนำเสนอวิธีแก้ปัญหาและบริการได้
 # ระบบแสดงตัวอย่าง
-![Cross-Border E-commerce Preview.jpg](https://upload-images.jianshu.io/upload_images/28926578-c92f4a5fac5a8e26.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![images.jpg](/images.jpg)
 
 
 
@@ -163,11 +161,11 @@
 
 
 
-| ระบบ | ดาวน์โหลดแอป | URL H5 | URL PC |
-|--|--|--|--|
-| ห้างสรรพสินค้า | https://cross-border.bizspring.cn/shop.apk | https://cross-border.bizspring.cn/shop/# | https://cross-border.bizspring.cn/pc/# |
-| พอร์ทัลสำหรับผู้ค้า | https://cross-border.bizspring.cn/merchant.apk | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
-| พอร์ทัลสำหรับผู้บริหาร |  |  https://cross-border.bizspring.cn |https://cross-border.bizspring.cn |
+| ระบบ  | URL H5 | URL PC |
+|--|--|--|
+| ห้างสรรพสินค้า  | https://cross-border.bizspring.cn | https://cross-border.bizspring.cn |
+| พอร์ทัลสำหรับผู้ค้า  | https://cross-border.bizspring.cn/merchant/# | https://cross-border.bizspring.cn/biz/#|
+| พอร์ทัลสำหรับผู้บริหาร |  https://cross-border.bizspring.cn/manager/ |https://cross-border.bizspring.cn/manager/ |
 
 
 
