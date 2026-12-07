@@ -156,7 +156,7 @@ La arquitectura multiservicio mejora la resiliencia general de la plataforma, mi
 
  **Plataforma omnicanal para clientes**<br />La plataforma para clientes de BizSpring permite a los consumidores comprar en cualquier momento y en cualquier lugar. Diseñada para ser sencilla y fácil de usar, la plataforma permite a los consumidores buscar y comprar productos directamente en sus dispositivos móviles. Pueden disfrutar de recomendaciones y servicios personalizados, ver los detalles de los productos, comparar precios y calidad entre diferentes comerciantes, realizar pedidos y efectuar pagos. La plataforma también facilita los canales de comunicación entre consumidores y comerciantes, permitiendo a los consumidores plantear preguntas o proporcionar comentarios, mientras que los comerciantes ofrecen soluciones y servicios.
 # Vista previa del sistema
-![Vista previa del comercio electrónico transfronterizo.jpg](https://upload-images.jianshu.io/upload_images/28926578-c92f4a5fac5a8e26.jpg?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
+![images.jpg](/images.jpg)
 
 
 
